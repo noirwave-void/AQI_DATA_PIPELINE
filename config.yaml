@@ -1,0 +1,17 @@
+api:
+  key: "233dd2c9e750e0898b759d57ca5a7e975fb1c943d0dc6eddaabde66fbabd1237"
+  base_url: "https://api.openaq.org/v3"
+
+pipeline:
+  target_cities: ["Delhi", "Mumbai", "New York", "London", "Tokyo"]
+  parameters: ["pm25", "pm10", "co"]
+  
+storage:
+  bronze_path: "data/bronze"
+  silver_path: "data/silver"
+
+database:
+  user: "root"
+  password: "Nehul@2007"
+  host: "localhost"
+  db_name: "air_api_db"
